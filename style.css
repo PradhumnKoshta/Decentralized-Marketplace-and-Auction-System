@@ -1,0 +1,149 @@
+:root {
+  --bg: #05030A;
+  --panel: #0D0914;
+  --accent: #8a2be2;
+  --accent2: #c08aff;
+  --text: #e7d9ff;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(180deg, #05030A, #0E0616);
+  color: var(--text);
+}
+
+/* Landing */
+.landing {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #08040D;
+}
+.landing-box {
+  text-align: center;
+}
+.landing-logo {
+  width: 140px;
+  border-radius: 14px;
+  box-shadow: 0 0 20px rgba(138,43,226,0.4);
+}
+.landing-title {
+  margin-top: 15px;
+  font-size: 34px;
+  color: var(--accent2);
+}
+.landing-sub {
+  color: #d6c7ff;
+  margin-bottom: 20px;
+}
+
+/* Hidden class */
+.hidden {
+  display: none;
+}
+
+/* Topbar */
+.topbar {
+  padding: 16px 30px;
+  display: flex;
+  justify-content: space-between;
+  background: #0c0812;
+  border-bottom: 1px solid rgba(138,43,226,0.1);
+}
+.logo {
+  width: 45px;
+  border-radius: 8px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.bt1 { font-weight: bold; color: var(--accent2); }
+.bt2 { font-size: 13px; }
+
+/* Hero */
+.hero {
+  display: flex;
+  align-items: center;
+  padding: 40px 30px;
+  gap: 40px;
+}
+.hero-title {
+  font-size: 36px;
+  color: var(--accent2);
+}
+.hero-p {
+  margin: 10px 0 25px;
+}
+.hero-img {
+  width: 260px;
+  border-radius: 12px;
+  box-shadow: 0 0 40px rgba(138,43,226,0.2);
+}
+
+/* Inputs & Buttons */
+.input {
+  width: 100%;
+  padding: 10px;
+  color: var(--text);
+  background: #130e1b;
+  border-radius: 8px;
+  border: 1px solid rgba(138,43,226,0.12);
+  margin-bottom: 12px;
+}
+.btn {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #1a1325;
+  color: var(--text);
+}
+.btn.primary {
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
+  color: #fff;
+}
+.big {
+  padding: 14px 26px;
+  font-size: 16px;
+}
+
+/* Cards */
+.card {
+  background: #120d18;
+  margin: 20px 0;
+  padding: 20px;
+  border-radius: 14px;
+  border: 1px solid rgba(138,43,226,0.1);
+}
+
+/* Auction Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+.auction-card {
+  background: #0d0914;
+  border-radius: 12px;
+  padding-bottom: 12px;
+}
+.art {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  background: #0a0710;
+  border-radius: 12px 12px 0 0;
+}
+.card-body { padding: 12px; }
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 20px;
+  opacity: 0.8;
+}

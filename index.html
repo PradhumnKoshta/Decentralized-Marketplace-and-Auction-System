@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AuctionWeb3</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/web3@latest/dist/web3.min.js"></script>
+  <script src="contract.js"></script>
+</head>
+<body>
+
+<!-- LANDING PAGE -->
+<div id="landing" class="landing">
+  <div class="landing-box">
+    <img src="logo.png" class="landing-logo">
+    <h1 class="landing-title">Auction</h1>
+    <p class="landing-sub"></p>
+    <button class="btn primary big" onclick="enterSite()">Enter Auction House</button>
+  </div>
+</div>
+
+<!-- MAIN APP -->
+<div id="app" class="hidden">
+
+  <!-- TOP BAR -->
+  <header class="topbar">
+    <div class="brand">
+      <img src="logo.png" class="logo">
+      <div class="brand-text">
+        <div class="bt1">Auction</div>
+        <div class="bt2"></div>
+      </div>
+    </div>
+    <button id="connectBtn" class="btn primary" onclick="connectWallet()">Connect Wallet</button>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-left">
+      <h1 class="hero-title">A Decentralized Art Auction House</h1>
+      <p class="hero-p">Upload art, set auction parameters, require bonds, auto-refund bidders, and run secure Web3 auctions.</p>
+      <button class="btn primary" onclick="scrollToCreate()">Create Auction</button>
+      <button class="btn" onclick="scrollToAuctions()">Explore Auctions</button>
+    </div>
+    <img src="logo.png" class="hero-img">
+  </section>
+
+  <main class="container">
+
+    <!-- OWNER PANEL -->
+    <section class="card" id="ownerPanel" style="display:none;">
+      <h2>Owner Panel</h2>
+      <p>Default Bond (wei):</p>
+      <input id="newBond" class="input" placeholder="e.g. 10000000000000000">
+      <button class="btn primary" onclick="updateDefaultBond()">Update Default Bond</button>
+    </section>
+
+    <!-- CREATE AUCTION -->
+    <section class="card" id="createSection">
+      <h2>Create Auction</h2>
+
+      <p>Select Artwork File</p>
+      <input id="fileInput" type="file" class="input">
+
+      <input id="title" class="input" placeholder="Artwork Title">
+      <input id="desc" class="input" placeholder="Description">
+      
+      <p>Start</p>
+      <input id="start" type="datetime-local" class="input">
+
+      <p>End</p>
+      <input id="end" type="datetime-local" class="input">
+
+      <input id="reserve" class="input" placeholder="Reserve Price (ETH)" value="0.01">
+      <input id="bond" class="input" placeholder="Bond Required (ETH)" value="0.01">
+
+      <button id="uploadBtn" class="btn primary" onclick="uploadAndCreate()">Upload & Create Auction</button>
+    </section>
+
+    <!-- AUCTIONS -->
+    <section class="card" id="auctionSection">
+      <h2>Live Auctions</h2>
+      <div id="auctionList" class="grid"></div>
+      <button class="btn" onclick="loadAuctions()">Reload</button>
+    </section>
+
+  </main>
+
+  <footer class="footer">Auction House</footer>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
